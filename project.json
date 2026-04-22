@@ -1,0 +1,100 @@
+{
+  "name": "API",
+  "projectId": "109462fb-0bc7-4e60-a95b-4efea7a3eff6",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "atuipath_utilities": "[1.0.7]",
+    "CustomTestReporter": "[1.0.7]",
+    "ReporterForUiPath.Activities": "[3.0.1]",
+    "UiPath.Excel.Activities": "[3.4.1]",
+    "UiPath.System.Activities": "[25.12.0-preview]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.WebAPI.Activities": "[2.4.0]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.185.0",
+  "projectVersion": "1.0.229524121",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "0b9fdfa1-f646-4d60-a711-50fde6089ccf",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "templateType": "TestCase",
+        "fileName": ".templates\\TestCaseTemplateUpdated.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "3809f12d-a866-4274-b149-110f7cb9dd78",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestData\\TestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "30c4ca20-ce79-4cab-93dd-0f8d3091bbfa",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC_02_Verify_UserAPI.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7f6a9dbb-90b7-42f8-a675-fc552f0c40b1",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC_03_Post.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "3fde081e-8edd-4248-a23b-94dac9ec3800",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC_04_Delete.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "20e34236-dd74-446a-9f65-cfddd91311f0",
+        "testCaseType": "TestCase",
+        "fileName": "TestCases\\TC_01_SignUp.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
